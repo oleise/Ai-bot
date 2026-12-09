@@ -19,3 +19,5 @@ AI-бот на базе Grok API с памятью диалога.
 2. Заполните `.env`
 3. `pip install -r requirements.txt`
 4. `python main.py`
+
+## Демо версия: [t.me/aichatgrokkkai_bot](t.me/aichatgrokkkai_bot)
