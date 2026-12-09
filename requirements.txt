@@ -1,0 +1,5 @@
+aiogram==3.34.0
+python-dotenv==1.2.4
+aiohttp-socks==0.10.1
+openai==1.58.1
+httpx[socks]==0.29.0
